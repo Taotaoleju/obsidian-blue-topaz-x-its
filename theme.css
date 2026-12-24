@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /*
- * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.0)
+ * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.1)
  * Author: Taotaoleju (https://github.com/Taotaoleju/obsidian-blue-topaz-x-its)
  * License: GNU General Public License v2.0 (GPL-2.0) — see LICENSE file.
  *
@@ -14859,7 +14859,7 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --kanban-card-text-color: var(--text-normal);
 }
 /* ============================================================================
- * Blue Topaz x ITS 定制融合覆写层（v1.0.0）
+ * Blue Topaz x ITS 定制融合覆写层（v1.0.1）
  * 主底子：ITS Theme（22）——保留衬线标题、红闪电分割线、行内代码、表格、引用块、
  *         标签页、规则书风 Callout 卡片、暗红文件夹、双链与弹窗风格。
  * 融合自 Blue Topaz（11）——暗色纯黑边栏、正文字体、斜体色、粗斜体渐变、
@@ -14890,8 +14890,8 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   /* 标题统一锁定方案 F 的 1 级玉红（同时作为 22 的主红基准） */
   --headers: #c04851;
   --header-border-line-color: #283345;
-  /* 强调文字色（加粗：暖杏烫金「蛋壳黄」；斜体 & 粗斜体渐变：来自 11） */
-  --accent-strong: #f8c387;
+  /* 强调文字色（加粗：柔和米金「浅驼色」；斜体 & 粗斜体渐变：来自 11） */
+  --accent-strong: #e2c17c;
   --accent-em: #a4ca8e;
   --strong-em-color-1: #43d3ff;
   --strong-em-color-2: #baaaff;
@@ -14957,8 +14957,8 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --header-border-line-color: rgba(51, 47, 44, 0.22);
   --blockquote-border-color: #b4a38a;
   --blockquote-background-color: #f2e6ce;
-  /* 强调文字色（加粗：暖杏烫金「山鸡褐」；斜体 & 粗斜体渐变：11 浅色版） */
-  --accent-strong: #986524;
+  /* 强调文字色（加粗：柔和米金「火泥棕」；斜体 & 粗斜体渐变：11 浅色版） */
+  --accent-strong: #aa6a4c;
   --accent-em: #099d4e;
   --strong-em-color-1: #1048ff;
   --strong-em-color-2: #14c8ff;
@@ -15131,7 +15131,14 @@ del,
   text-decoration-thickness: 2px;
 }
 
-/* 加粗文字：暖杏烫金（暗色蛋壳黄 / 浅色山鸡褐），排除标题、表头、链接、高亮与粗斜体以免抢色 */
+/* 加粗字体：沿用 ITS Theme（22）的无衬线字体与厚重字重（标题内仍保留衬线字体） */
+:is(.markdown-preview-view, .markdown-rendered) :not(h1):not(h2):not(h3):not(h4):not(h5):not(h6) > strong,
+.cm-s-obsidian span.cm-strong:not(.cm-header):not(.cm-formatting-strong) {
+  font-family: var(--font-default);
+  font-weight: var(--bold-weight, 900);
+}
+
+/* 加粗文字：柔和米金（暗色浅驼色 / 浅色火泥棕），排除标题、表头、链接、高亮与粗斜体以免抢色 */
 :is(.markdown-preview-view, .markdown-rendered) :not(h1):not(h2):not(h3):not(h4):not(h5):not(h6):not(a):not(th):not(mark):not(em) > strong:not([style*="color"]),
 .cm-s-obsidian span.cm-strong:not(.cm-em):not(.cm-header):not(.cm-highlight):not(.cm-hmd-internal-link):not(.cm-link):not(.cm-url):not(.cm-formatting-strong) {
   color: var(--accent-strong);
