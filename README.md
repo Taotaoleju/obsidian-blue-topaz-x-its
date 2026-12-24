@@ -62,3 +62,11 @@
 - **Blue Topaz**（MIT License, Copyright (c) 2020 whyt-byte）：
   > Partial style(s) is(are) sourced or adapted from Blue Topaz (https://github.com/PKM-er/Blue-Topaz_Obsidian-css), and I would like to express my appreciation to WhyI (https://github.com/whyt-byte) and pkmer.cn (https://pkmer.cn).
 - **配色来源**：中国色（中国传统颜色）— http://hag.cc/
+
+### 二次分发致谢 Attribution
+
+如你基于本主题二次修改并公开发布，请保留上述两位上游原作者的版权与致谢，并在你的 CSS 文件及 README.md 中附上以下声明（并继续遵循 GPL-2.0 协议）：
+
+> If you want to distribute the whole or parts of this theme, please keep the upstream credits above and include the following sentences in your CSS file(s) and README.md:
+>
+> Partial or full style(s) are sourced or adapted from Blue Topaz x ITS (https://github.com/Taotaoleju/obsidian-blue-topaz-x-its) by Taotaoleju.
