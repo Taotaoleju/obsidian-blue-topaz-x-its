@@ -15100,12 +15100,12 @@ body.theme-light {
 
 /* ---------- 5. 正文字体（11）、强调与列表层级 ---------- */
 /* 关键：必须写在 body.theme-dark, body.theme-light 上才能压过 ITS 基座同款选择器（权重高于裸 body）；
- * 同时去掉未设置的 var(--font-text-override)，避免整条声明失效导致回落成 ITS 默认微软雅黑 Light。
- * 字体栈完全照抄 Blue Topaz 原版，确保和「11」正文渲染一模一样；标题继续保留 ITS 衬线字体。 */
+ * 使用 var(--font-text-override, var(--font-text-theme))：用户在 Obsidian 设置里手选字体时优先尊重，
+ * 未设置时自动回落到主题字体栈（同时兼容「霞鹜文楷 屏幕阅读版」与标准版「霞鹜文楷」）；标题仍保留 ITS 衬线字体。 */
 body.theme-dark,
 body.theme-light {
-  --font-text-theme: Bookerly, "Inter", "Segoe UI", "霞鹜文楷 GB", "LXGW WenKai", "Microsoft YaHei";
-  --font-text: var(--font-text-theme);
+  --font-text-theme: Bookerly, "Inter", "Segoe UI", "LXGW WenKai Screen", "霞鹜文楷 屏幕阅读版", "霞鹜文楷 GB", "LXGW WenKai", "Microsoft YaHei";
+  --font-text: var(--font-text-override, var(--font-text-theme));
   /* 代码块与行内代码字体：对齐 Blue Topaz（11）的无衬线等宽字体栈，压过 ITS 基座的 Fira Code */
   --font-monospace-theme: "JetBrains Mono", Consolas, Monaco, "等距更纱黑体 SC", "Source Han Mono", "Microsoft Yahei Mono", "Segoe UI Emoji", "Microsoft YaHei", "Source Code Pro", monospace;
   --font-monospace: var(--font-monospace-theme);
@@ -15121,7 +15121,7 @@ body.theme-light {
 :is(.markdown-preview-view, .markdown-rendered),
 .markdown-source-view.mod-cm6 .cm-scroller,
 .markdown-source-view {
-  font-family: var(--font-text-theme);
+  font-family: var(--font-text);
   line-height: 1.5;
   -webkit-font-smoothing: subpixel-antialiased;
 }
