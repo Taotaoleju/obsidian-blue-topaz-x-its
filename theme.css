@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /*
- * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.1)
+ * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.2)
  * Author: Taotaoleju (https://github.com/Taotaoleju/obsidian-blue-topaz-x-its)
  * License: GNU General Public License v2.0 (GPL-2.0) — see LICENSE file.
  *
@@ -14859,7 +14859,7 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --kanban-card-text-color: var(--text-normal);
 }
 /* ============================================================================
- * Blue Topaz x ITS 定制融合覆写层（v1.0.1）
+ * Blue Topaz x ITS 定制融合覆写层（v1.0.2）
  * 主底子：ITS Theme（22）——保留衬线标题、红闪电分割线、行内代码、表格、引用块、
  *         标签页、规则书风 Callout 卡片、暗红文件夹、双链与弹窗风格。
  * 融合自 Blue Topaz（11）——暗色纯黑边栏、正文字体、斜体色、粗斜体渐变、
@@ -15385,15 +15385,19 @@ body {
   --code-builtin: #8c6800;
 }
 
-/* 仅覆盖多行代码块基础字色与字体（用 11 无衬线等宽字体栈），行内代码依然保留 22 亮红/玫瑰红 */
+/* 仅覆盖多行代码块基础字色与字体（用 11 无衬线等宽字体栈），并局部重设 --code-normal 压过 ITS 的亮红默认值 */
+:is(.markdown-preview-view, .markdown-rendered) pre,
 :is(.markdown-preview-view, .markdown-rendered) pre code,
-.cm-s-obsidian .HyperMD-codeblock:not(.cm-formatting) {
+.cm-s-obsidian .HyperMD-codeblock:not(.cm-formatting),
+.cm-s-obsidian .HyperMD-codeblock span.cm-hmd-codeblock:not(.cm-formatting),
+.cm-s-obsidian .HyperMD-codeblock span.cm-inline-code:not(.cm-formatting) {
+  --code-normal: var(--code-block-text);
   color: var(--code-block-text);
   font-family: var(--font-monospace-theme);
 }
-/* 显式确保行内代码保持 22 的标志性红色与背景 */
+/* 行内代码严格限定在非多行代码块行内，避免误染实时预览里的多行代码块为亮红 */
 :is(.markdown-preview-view, .markdown-rendered) :not(pre) > code,
-.cm-s-obsidian span.cm-inline-code:not(.cm-formatting) {
+.cm-s-obsidian .cm-line:not(.HyperMD-codeblock) span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-codeblock) {
   color: var(--code-text);
   background-color: var(--code-bg);
 }
