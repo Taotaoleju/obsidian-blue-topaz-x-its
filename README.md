@@ -4,6 +4,8 @@
 
 > A dual-mode Obsidian theme built on **ITS Theme** (GPL-2.0), blending selected styles from **Blue Topaz** (MIT) with traditional Chinese color palettes for comfortable dark and warm eye-care light reading.
 
+![Blue Topaz x ITS 暗色与浅色模式预览](screenshot.png)
+
 ## 特色亮点
 
 - **双模式护眼底色**
