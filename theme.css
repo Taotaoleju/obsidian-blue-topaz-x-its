@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /*
- * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.2)
+ * Blue Topaz x ITS — Custom Obsidian Theme (v1.0.3)
  * Author: Taotaoleju (https://github.com/Taotaoleju/obsidian-blue-topaz-x-its)
  * License: GNU General Public License v2.0 (GPL-2.0) — see LICENSE file.
  *
@@ -14859,7 +14859,7 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --kanban-card-text-color: var(--text-normal);
 }
 /* ============================================================================
- * Blue Topaz x ITS 定制融合覆写层（v1.0.2）
+ * Blue Topaz x ITS 定制融合覆写层（v1.0.3）
  * 主底子：ITS Theme（22）——保留衬线标题、红闪电分割线、行内代码、表格、引用块、
  *         标签页、规则书风 Callout 卡片、暗红文件夹、双链与弹窗风格。
  * 融合自 Blue Topaz（11）——暗色纯黑边栏、正文字体、斜体色、粗斜体渐变、
@@ -14895,9 +14895,15 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --accent-em: #a4ca8e;
   --strong-em-color-1: #43d3ff;
   --strong-em-color-2: #baaaff;
-  /* 缩进竖线（第 5 项：11 细腻灰线） */
-  --indentation-guide-color: #3b4250;
-  --indentation-guide-color-active: #5a6578;
+  /* 缩进竖线（第 5 项：11 细腻灰线；同步更新 --list-color-1~6，避免被 ITS 旧变量压成看不见的深蓝黑） */
+  --indentation-guide-color: #525d70;
+  --indentation-guide-color-active: #7f8ea8;
+  --list-color-1: var(--indentation-guide-color);
+  --list-color-2: var(--indentation-guide-color);
+  --list-color-3: var(--indentation-guide-color);
+  --list-color-4: var(--indentation-guide-color);
+  --list-color-5: var(--indentation-guide-color);
+  --list-color-6: var(--indentation-guide-color);
   /* 高亮底色（第 11 项：普通高亮留 22，另三种用 H4 丹青三色） */
   --highlight: #7a141466;
   --hl-strong-bg: rgba(32, 137, 77, 0.40);
@@ -14962,9 +14968,15 @@ body:not(.wotc-beyond) .wotc-beyond:is(.markdown-source-view,
   --accent-em: #099d4e;
   --strong-em-color-1: #1048ff;
   --strong-em-color-2: #14c8ff;
-  /* 缩进竖线（11 暖纸适配） */
-  --indentation-guide-color: rgba(110, 96, 78, 0.26);
-  --indentation-guide-color-active: rgba(110, 96, 78, 0.55);
+  /* 缩进竖线（11 暖纸适配；同步更新 --list-color-1~6） */
+  --indentation-guide-color: rgba(110, 96, 78, 0.36);
+  --indentation-guide-color-active: rgba(110, 96, 78, 0.65);
+  --list-color-1: var(--indentation-guide-color);
+  --list-color-2: var(--indentation-guide-color);
+  --list-color-3: var(--indentation-guide-color);
+  --list-color-4: var(--indentation-guide-color);
+  --list-color-5: var(--indentation-guide-color);
+  --list-color-6: var(--indentation-guide-color);
   /* 高亮底色（普通高亮留 22，另三种用 H4 丹青三色） */
   --highlight: rgba(229, 149, 149, 0.37);
   --hl-strong-bg: rgba(32, 137, 77, 0.22);
